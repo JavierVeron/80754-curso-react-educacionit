@@ -1,0 +1,52 @@
+[
+    {
+        "id":1,
+        "nombre":"Curso de Javascript desde cero",
+        "descripcion":"Aprende a programar con el lenguaje más utilizado en internet para el desarrollo frontend de sitios web.",
+        "precio":156000,
+        "precioDescuento":93000,
+        "duracion":3,
+        "nivel":"principiante",
+        "categoria":"frontend"
+    },
+    {
+        "id":2,
+        "nombre":"Curso de Javascript Desarrollador Avanzado",
+        "descripcion":"Domina la técnica avanzada de programación multiparadigma en ECMAScript y avanza en tu camino como desarrollador frontend.",
+        "precio":328000,
+        "precioDescuento":196000,
+        "duracion":4,
+        "nivel":"intermedio",
+        "categoria":"frontend"
+    },
+    {
+        "id":3,
+        "nombre":"Curso de React.JS Developer",
+        "descripcion":"Domina la librería JavaScript más demandada en la industria para el desarrollo front end y construye un proyecto con las mejores prácticas del mercado laboral.",
+        "precio":410000,
+        "precioDescuento":246000,
+        "duracion":5,
+        "nivel":"avanzado",
+        "categoria":"frontend"
+    },
+    {
+        "id":4,
+        "nombre":"Curso de Node.js Backend",
+        "descripcion":"Ingresa al mundo de Node.JS, el lenguaje que ofrece la mayor velocidad de procesamiento a tus aplicaciones.",
+        "precio":546000,
+        "precioDescuento":328000,
+        "duracion":6,
+        "nivel":"avanzado",
+        "categoria":"backend"
+    },
+    {
+        "id":5,
+        "nombre":"Curso de Introducción a MongoDB",
+        "descripcion":"Aprende a gestionar la base de datos NoSQL líder del mercado. Domina todos los conceptos para saber cuándo incorporar un motor NoSQL en tu proyecto. Analiza, diseña, implementa y mantiene implementaciones de MongoDB locales y en la nube.",
+        "precio":187000,
+        "precioDescuento":112000,
+        "duracion":5,
+        "nivel":"intermedio",
+        "categoria":"backend"
+    }
+]

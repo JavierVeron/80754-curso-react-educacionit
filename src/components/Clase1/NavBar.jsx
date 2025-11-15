@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import Logo from "./Logo"
 
 const NavBar = () => {
@@ -10,13 +11,13 @@ const NavBar = () => {
                 <div className="col-md-10">
                     <ul className="nav">
                         <li className="nav-item">
-                            <a className="nav-link active" href="#">Cursos y Carreras</a>
+                            <Link className="nav-link active fw-bold" to={"/cursos"}>Cursos y Carreras</Link>
                         </li>
                         <li className="nav-item">
-                            <a className="nav-link" href="#">Empleos</a>
+                            <Link className="nav-link fw-bold" to={"/empleos"}>Empleos</Link>
                         </li>
                         <li className="nav-item">
-                            <a className="nav-link" href="#">Corporate Trainning</a>
+                            <Link className="nav-link fw-bold" to={"/corporate"}>Corporate Trainning</Link>
                         </li>
                     </ul>
                 </div>

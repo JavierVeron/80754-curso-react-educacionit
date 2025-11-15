@@ -22,3 +22,26 @@
   color: #15163d;
   background-color: #bdeb08;
 }
+
+.fondoEmpleo {
+  background-image: url("https://plus.unsplash.com/premium_photo-1661400100934-1ba03c96cc14?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHBlcnNvbmFzJTIwdHJhYmFqYW5kb3xlbnwwfHwwfHx8MA%3D%3D");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.fondoCorporate {
+  background-image: url("https://img.freepik.com/foto-gratis/equipo-trabajando-juntos-proyecto_23-2149325411.jpg?semt=ais_hybrid&w=740&q=80");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* offset-x | offset-y | blur-radius | color */
+}
+
+.botonCurso {
+  color:#15163d;
+  background-Color:#bdeb08;
+}
