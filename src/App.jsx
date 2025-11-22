@@ -5,25 +5,12 @@ import CorporateTrainning from "./components/Clase4/CorporateTrainning"
 import Footer from "./Footer"
 import Header from "./Header"
 import Curso from "./components/Clase4/Curso"
+import Layout from "./components/Clase5/Layout"
+import GarantiaDeAprendizaje from "./components/Clase4/GarantiaDeAprendizaje"
+import PostList from "./components/Clase5/PostList"
+import ConsumiAPI from "./components/Clase5/ConsumoAPI"
 
 function App() {
-  /* let routes = useRoutes([
-    {
-      path:"/",
-      element:<Cursos />
-    },
-    {
-      path:"/empleos",
-      element:<Empleos />
-    },
-    {
-      path:"/corporate",
-      element:<CorporateTrainning />
-    },
-  ]);
-
-  return routes; */
-
   return (
     <>
       <BrowserRouter>
@@ -36,10 +23,23 @@ function App() {
           <Route path={"/empleos"} element={<Empleos isLoggedIn={true} />} />
           <Route path={"/corporate"} element={<CorporateTrainning  isLoggedIn={false}/>} />
         </Routes>
+        <ConsumiAPI />
         <Footer />
       </BrowserRouter>
     </>
   )
+
+  /* return (
+    <Layout>
+      <h1>Educación IT</h1>
+      <h3>Curso de React.JS Developer</h3>
+      <GarantiaDeAprendizaje />
+    </Layout>
+  ) */
+
+  /* return (
+    <PostList />
+  ) */
 }
 
 export default App
