@@ -1,0 +1,13 @@
+// 200 => OK
+
+// Redirecciones
+// 303/304 => REDIRECT
+
+// Errores del rango 400 => Errores del Usuario
+// 400 => BAD REQUEST (URL => ok, DATOS => error)
+// 404 => PAGE/URL NOT FOUND
+
+// Errores del rango 500 => Errores del Servidor
+// 500 => SERVER ERROR (ERROR DEL SERVIDOR)
+
+Para mayor información: https://developer.mozilla.org/es/docs/Web/HTTP/Reference/Status

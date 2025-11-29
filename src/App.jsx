@@ -1,14 +1,13 @@
-import { BrowserRouter, Routes, Route, useRoutes } from "react-router-dom"
+import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Cursos from "./components/Clase4/Cursos"
 import Empleos from "./components/Clase4/Empleos"
 import CorporateTrainning from "./components/Clase4/CorporateTrainning"
 import Footer from "./Footer"
 import Header from "./Header"
 import Curso from "./components/Clase4/Curso"
-import Layout from "./components/Clase5/Layout"
-import GarantiaDeAprendizaje from "./components/Clase4/GarantiaDeAprendizaje"
-import PostList from "./components/Clase5/PostList"
-import ConsumiAPI from "./components/Clase5/ConsumoAPI"
+import APIXml from "./components/Clase6/APIXml"
+import APIFetch from "./components/Clase6/APIFetch"
+import APIAxios from "./components/Clase6/APIAxios"
 
 function App() {
   return (
@@ -23,23 +22,11 @@ function App() {
           <Route path={"/empleos"} element={<Empleos isLoggedIn={true} />} />
           <Route path={"/corporate"} element={<CorporateTrainning  isLoggedIn={false}/>} />
         </Routes>
-        <ConsumiAPI />
+        <APIAxios />
         <Footer />
       </BrowserRouter>
     </>
   )
-
-  /* return (
-    <Layout>
-      <h1>Educación IT</h1>
-      <h3>Curso de React.JS Developer</h3>
-      <GarantiaDeAprendizaje />
-    </Layout>
-  ) */
-
-  /* return (
-    <PostList />
-  ) */
 }
 
 export default App
