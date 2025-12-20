@@ -5,8 +5,6 @@ import CorporateTrainning from "./components/Clase4/CorporateTrainning"
 import Footer from "./Footer"
 import Header from "./Header"
 import Curso from "./components/Clase4/Curso"
-import Contador from "./components/Clase7/Contador"
-import Tareas from "./components/Clase7/Tareas"
 
 function App() {
   return (
@@ -14,7 +12,7 @@ function App() {
       <BrowserRouter>
         <Header />
         <Routes>
-          <Route path={"/"} element={<Tareas />} />
+          <Route path={"/"} element={<Cursos />} />
           <Route path={"/cursos"} element={<Cursos />} />
           <Route path={"/cursos/:id"} element={<Curso />} />
           <Route path={"/cursos/nivel/:idNivel"} element={<Cursos />} />
